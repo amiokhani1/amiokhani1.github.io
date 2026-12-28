@@ -4,6 +4,6 @@ Professional website covering research, evaluation and policy across WASH, gover
 
 Static HTML/CSS/JS; public content only. Updates should retain attribution and link to published research.
 
-## MEAL tools
+## Practical Tools
 - [EvidenceLab](https://amiokhani1.github.io/evidencelab/) — matched pre/post assessment analysis.
 - [FieldCheck](https://amiokhani1.github.io/fieldcheck/) — attendance verification, unique participant counting and engagement analysis (public beta).
