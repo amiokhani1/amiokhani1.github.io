@@ -1,5 +1,7 @@
 # EvidenceLab — Pre/Post-Test Assessment Analyser
 
+This is the deployed copy for GitHub Pages. The [standalone EvidenceLab repository](https://github.com/amiokhani1/evidencelab) is the source of record and contains documentation and tests.
+
 A free browser-based monitoring, evaluation, accountability and learning (MEAL) tool by Emmanuel Ami-Okhani.
 
 **Use the tool:** https://amiokhani1.github.io/evidencelab/
